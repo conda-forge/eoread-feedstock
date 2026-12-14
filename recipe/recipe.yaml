@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: eoread
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/hygeos/eoread/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7f37654a5c1982fd696003503db4536a46839f34a02d6afdb50a1bb6227424e1
+  sha256: 9f74132531006fdfb51bd59ffcedf720e9077b6d9fbb2c9fd52b2c6e480da10e
 
 build:
   number: 0
@@ -22,7 +22,7 @@ requirements:
     - pip
     - poetry-core >=2.0
   run:
-    - python >=${{ python_min }},<3.14
+    - python >=${{ python_min }}
     - hygeos-core >=2.0.2,<3.0
     - xarray
     - dask
